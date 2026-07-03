@@ -1,0 +1,89 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Models and generated artifacts
+# =========================
+# models/*.pkl
+# models/*.joblib
+
+# Keep model metadata if you want to document the model config
+# Remove this line if you do NOT want to upload metadata
+# models/model_metadata.json
+
+# =========================
+# Data files
+# =========================
+# *.csv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+
+# If you want to keep a sample dataset, create a docs/ or sample_data/ folder
+# and unignore it manually, for example:
+# !sample_data/sample.csv
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+!.vscode/settings.json
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Cache
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Docs
+docs/*
+
+# Notebooks
+notebooks/*

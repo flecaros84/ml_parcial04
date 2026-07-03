@@ -1,0 +1,109 @@
+{
+    "target": "performance_score",
+    "features": [
+        "team_name",
+        "player_role",
+        "map_played",
+        "match_type",
+        "kills",
+        "assists",
+        "deaths",
+        "accuracy_percent",
+        "reaction_time_ms",
+        "fatigue_index",
+        "win_probability"
+    ],
+    "numeric_features": [
+        "kills",
+        "assists",
+        "deaths",
+        "accuracy_percent",
+        "reaction_time_ms",
+        "fatigue_index",
+        "win_probability"
+    ],
+    "categorical_features": [
+        "team_name",
+        "player_role",
+        "map_played",
+        "match_type"
+    ],
+    "excluded_columns": [
+        "record_id",
+        "player_id",
+        "performance_score",
+        "match_outcome",
+        "mvp_award"
+    ],
+    "saved_models": {
+        "Regresión Lineal": "modelo_regresion_lineal_performance_score.pkl",
+        "SVR": "modelo_svr_performance_score.pkl",
+        "Decision Tree": "modelo_decision_tree_performance_score.pkl"
+    },
+    "metrics": [
+        {
+            "Modelo": "Regresión Lineal",
+            "R2": 0.9999998788327137,
+            "MSE": 1.2887857133301688e-05,
+            "RMSE": 0.003589966174395197,
+            "MAE": 0.002683014106946478
+        },
+        {
+            "Modelo": "SVR",
+            "R2": 0.9519124422251841,
+            "MSE": 5.114792891654087,
+            "RMSE": 2.261590787842506,
+            "MAE": 1.2478217304596313
+        },
+        {
+            "Modelo": "Decision Tree",
+            "R2": 0.709158898816918,
+            "MSE": 30.935070645470546,
+            "RMSE": 5.561930478302524,
+            "MAE": 4.4817245072688525
+        }
+    ],
+    "selected_predictive_model": "SVR",
+    "analytical_reference_model": "Regresión Lineal",
+    "classification": {
+        "model_name": "Gradient Boosting",
+        "model_file": "modelo_gradient_boosting_performance_level.pkl",
+        "target": "performance_level",
+        "features": [
+            "team_name",
+            "player_role",
+            "map_played",
+            "match_type",
+            "kills",
+            "assists",
+            "deaths",
+            "accuracy_percent",
+            "reaction_time_ms",
+            "fatigue_index",
+            "win_probability"
+        ],
+        "labels": [
+            "Bajo",
+            "Medio",
+            "Alto"
+        ],
+        "classifier_classes_order": [
+            "Alto",
+            "Bajo",
+            "Medio"
+        ],
+        "bins": [
+            16.58,
+            40.52,
+            49.56,
+            87.36
+        ],
+        "metrics": {
+            "accuracy": 0.8655,
+            "precision_macro": 0.8676,
+            "recall_macro": 0.8654,
+            "f1_score_macro": 0.8662,
+            "roc_auc_macro": 0.9655
+        }
+    }
+}
